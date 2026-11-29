@@ -150,6 +150,12 @@ The minimum is this program's floor, not the source's and not a target. The sour
 
 If the word you met is a plural, `awc` opens the entry of its singular, as the source's own example does ("chimneys", cleared as "chimney"). For any other form, look up the word the dictionary lists: for "trimmed", clear "trim".
 
+## Privacy: no telemetry, ever
+
+This software collects no data. No telemetry, no analytics, no tracking, no account, nothing about you or your machine is sent to us or anyone. It makes no network calls when it runs. The only downloads are the dictionary fetch scripts, which you run yourself, once, from Project Gutenberg and Wikimedia; nothing about you is sent. If you see a program sending data out, it is not from this project.
+
+Found a bug? Tell us: open an issue on this repository with what you did and what happened. We read every report. We never ask for your private data.
+
 ## Credits and notice
 
 The word-clearing procedure is the work of L. Ron Hubbard. This project is independent. It is not affiliated with, sponsored by or endorsed by the Church of Scientology or any related organization. See `NOTICE`.
