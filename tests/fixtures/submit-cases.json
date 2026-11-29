@@ -1,0 +1,1381 @@
+[
+ {
+  "name": "full pass",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "nothing answered",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern"
+  }
+ },
+ {
+  "name": "no entry",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "zzyzx"
+  }
+ },
+ {
+  "name": "skip a plain sense",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "glim",
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    }
+   ]
+  }
+ },
+ {
+  "name": "skip the sense that fits",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 2
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "every sense skipped",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lanthorn",
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "skip": true
+    }
+   ]
+  }
+ },
+ {
+  "name": "derivation not read",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": false,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "notes not read",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "concept not clear",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": false
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "idiom missing and idiom wrongly skipped",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "skip": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "inside word not cleared",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [
+    "wick"
+   ],
+   "children": []
+  }
+ },
+ {
+  "name": "inside word in ledger",
+  "ledger": [
+   "wick"
+  ],
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [
+    "wick"
+   ],
+   "children": []
+  }
+ },
+ {
+  "name": "inside word cleared by child",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [
+    "wick"
+   ],
+   "children": [
+    {
+     "awc": 1,
+     "user": "tester",
+     "word": "wick",
+     "senses": [
+      {
+       "entry": 1,
+       "n": 1,
+       "sentences": [
+        "The wick burned low before the meeting ended.",
+        "He cut a new wick for the oil stove yesterday.",
+        "A wet wick will not catch fire easily."
+       ],
+       "concept_clear": true
+      }
+     ],
+     "derivation_cleared": true,
+     "context": "She turned the wick down and the flame grew small.",
+     "fits": {
+      "entry": 1,
+      "n": 1
+     }
+    }
+   ]
+  }
+ },
+ {
+  "name": "child fails so parent fails",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [
+    "wick"
+   ],
+   "children": [
+    {
+     "awc": 1,
+     "user": "tester",
+     "word": "wick",
+     "senses": [
+      {
+       "entry": 1,
+       "n": 1,
+       "sentences": [
+        "Wick good."
+       ],
+       "concept_clear": true
+      }
+     ],
+     "context": "She turned the wick down and the flame grew small.",
+     "fits": {
+      "entry": 1,
+      "n": 1
+     }
+    }
+   ]
+  }
+ },
+ {
+  "name": "child is the word itself",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": [
+    {
+     "awc": 1,
+     "word": "lantern"
+    }
+   ]
+  }
+ },
+ {
+  "name": "unknown sense and sentence reused",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "glim",
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "A glim of light showed under the cellar door.",
+      "The glim on the water faded after sunset.",
+      "We followed a glim through the trees for hours."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "sentences": [
+      "A glim of light showed under the cellar door.",
+      "He lit a glim and read the letter twice.",
+      "Douse that glim before the guard comes back."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 2,
+     "n": 9,
+     "sentences": []
+    }
+   ]
+  }
+ },
+ {
+  "name": "context without fits",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "wrong types everywhere",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "senses": "x",
+   "idioms": 7,
+   "inside_words": "wick",
+   "children": {
+    "a": 1
+   },
+   "fits": 3,
+   "context": 9
+  }
+ },
+ {
+  "name": "a plural in a sentence is another word",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "Two lanterns glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "no context given",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "Maria will carry the lantern for the whole troop tonight.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "idiom not used as printed",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "lantern",
+   "context": "He trimmed the lantern and set it on the long oak table.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "She hung the lantern by the barn door before dark.",
+      "Our lantern ran out of oil halfway up the trail.",
+      "One lantern glowed on the porch all through the storm."
+     ],
+     "concept_clear": true
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "skip": true
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "skip": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "sentences": [
+      "The old sailor had lantern jaws and a quiet voice.",
+      "Lantern jaws ran in his family for three generations.",
+      "The painter gave the judge lantern jaws and sunken cheeks."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern fly",
+     "sentences": [
+      "A lantern fly landed on the tent pole at dusk.",
+      "The children found a lantern fly under a broad leaf.",
+      "No lantern fly gives off light, whatever the old books said."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "To carry the lantern",
+     "sentences": [
+      "On the night hike Maria carried the lantern for the whole troop.",
+      "Somebody has to carry the lantern on a new trail.",
+      "Let the oldest scout carry the lantern this time."
+     ],
+     "concept_clear": true
+    },
+    {
+     "phrase": "Lantern wheel",
+     "sentences": [
+      "The clockmaker cut a lantern wheel from two brass disks.",
+      "A lantern wheel turned the big gear of the mill.",
+      "He oiled the lantern wheel before starting the clock."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "like cleared with like",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "like",
+   "context": "Do the children like the new teacher?",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "I like the smell of rain on dry ground.",
+      "My sisters like long walks after supper.",
+      "Most cats like a warm windowsill in winter."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "likely is not like",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "like",
+   "context": "Do the children like the new teacher?",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "It is likely to rain before the hike ends.",
+      "She will likely win the race on Saturday.",
+      "A likely story, said the tired old judge."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ },
+ {
+  "name": "likely cleared as its own word",
+  "object": {
+   "awc": 1,
+   "user": "tester",
+   "word": "likely",
+   "context": "It is likely to rain.",
+   "fits": {
+    "entry": 1,
+    "n": 1
+   },
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "sentences": [
+      "It is likely to rain before the hike ends.",
+      "She will likely win the race on Saturday.",
+      "A likely story, said the tired old judge."
+     ],
+     "concept_clear": true
+    }
+   ],
+   "derivation_cleared": true,
+   "idioms": [],
+   "notes_cleared": true,
+   "inside_words": [],
+   "children": []
+  }
+ }
+]

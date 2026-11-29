@@ -1,0 +1,415 @@
+[
+ {
+  "name": "two real sentences pass and a plural is refused",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": true,
+    "reasons": []
+   },
+   {
+    "i": 2,
+    "ok": true,
+    "reasons": []
+   },
+   {
+    "i": 3,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"LANTERN\" itself (another form of it is another word)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "too short",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "is too short to show the word in use"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "is too short to show the word in use"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "word missing",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"LANTERN\" itself (another form of it is another word)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "thin",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "says almost nothing besides the word; put the word to work in a real statement"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "says almost nothing besides the word; put the word to work in a real statement"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "restated by overlap",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "restates the definition (word overlap 1.00 > 0.60)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "copied run from definition",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "restates the definition (word overlap 0.62 > 0.60)",
+     "copies the definition text (\"a case with clear sides that holds a light\")"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "copied from the quotation",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "copies the definition text (\"the watchman swung his lantern twice\")"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "copied from context",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "copies the line the word came from (\"he trimmed the lantern and set it on the long\")"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "definition frames",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "is a definition frame (\"a lantern is ...\"), not a use of the word"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "is a definition frame (\"lantern something bright ...\"), not a use of the word"
+    ]
+   },
+   {
+    "i": 3,
+    "ok": false,
+    "reasons": [
+     "is a definition frame (\"lantern means a ...\"), not a use of the word"
+    ]
+   },
+   {
+    "i": 4,
+    "ok": false,
+    "reasons": [
+     "is a definition frame (\"lantern is when ...\"), not a use of the word"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "mentions",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "talks about the word instead of using it"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "talks about the word instead of using it"
+    ]
+   },
+   {
+    "i": 3,
+    "ok": false,
+    "reasons": [
+     "talks about the word instead of using it"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "is with a verb is a use",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": true,
+    "reasons": []
+   }
+  ]
+ },
+ {
+  "name": "repeats and one word changed",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": true,
+    "reasons": []
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "is sentence 1 with one word changed"
+    ]
+   },
+   {
+    "i": 3,
+    "ok": false,
+    "reasons": [
+     "repeats sentence 1"
+    ]
+   },
+   {
+    "i": 4,
+    "ok": true,
+    "reasons": []
+   }
+  ]
+ },
+ {
+  "name": "function word a",
+  "word": "A",
+  "judged": [
+   {
+    "i": 1,
+    "ok": true,
+    "reasons": []
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"A\" itself (another form of it is another word)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "other forms of a verb are other words",
+  "word": "WITHHOLD",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"WITHHOLD\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"WITHHOLD\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 3,
+    "ok": true,
+    "reasons": []
+   }
+  ]
+ },
+ {
+  "name": "phrase must stand as printed",
+  "word": "To carry the lantern",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"To carry the lantern\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"To carry the lantern\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 3,
+    "ok": true,
+    "reasons": []
+   },
+   {
+    "i": 4,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"To carry the lantern\" itself (another form of it is another word)"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "a longer word is another word",
+  "word": "BUT",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"BUT\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": true,
+    "reasons": []
+   }
+  ]
+ },
+ {
+  "name": "non-string and empty",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "is too short to show the word in use"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "is too short to show the word in use"
+    ]
+   },
+   {
+    "i": 3,
+    "ok": false,
+    "reasons": [
+     "is too short to show the word in use"
+    ]
+   },
+   {
+    "i": 4,
+    "ok": true,
+    "reasons": []
+   }
+  ]
+ },
+ {
+  "name": "likely is not like",
+  "word": "LIKE",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"LIKE\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 2,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"LIKE\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 3,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"LIKE\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 4,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"LIKE\" itself (another form of it is another word)"
+    ]
+   },
+   {
+    "i": 5,
+    "ok": true,
+    "reasons": []
+   },
+   {
+    "i": 6,
+    "ok": true,
+    "reasons": []
+   }
+  ]
+ },
+ {
+  "name": "possessive is refused",
+  "word": "LANTERN",
+  "judged": [
+   {
+    "i": 1,
+    "ok": false,
+    "reasons": [
+     "does not use the word \"LANTERN\" itself (another form of it is another word)"
+    ]
+   }
+  ]
+ }
+]

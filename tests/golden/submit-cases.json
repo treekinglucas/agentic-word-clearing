@@ -1,0 +1,3419 @@
+[
+ {
+  "name": "full pass",
+  "result": {
+   "word": "lantern",
+   "cleared": true,
+   "reasons": [],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": [
+   "lantern"
+  ]
+ },
+ {
+  "name": "nothing answered",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "no context is given: give the line the word was met in (step 2)",
+    "\"fits\" does not name the definition that fits the context (step 2)",
+    "sense 1.1 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic",
+    "sense 1.2 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic",
+    "sense 1.3 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic",
+    "the derivation is not marked cleared (step 4)",
+    "idiom \"Lantern jaws\" is not answered (step 5)",
+    "idiom \"Lantern fly\" is not answered (step 5)",
+    "idiom \"To carry the lantern\" is not answered (step 5)",
+    "idiom \"Lantern wheel\" is not answered (step 5)",
+    "the usage notes and synonyms are not marked cleared (step 6)"
+   ],
+   "notes": [],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.1 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic"
+     ],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.2 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic"
+     ],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.3 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic"
+     ],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"Lantern jaws\" is not answered (step 5)"
+     ],
+     "sentences": []
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"Lantern fly\" is not answered (step 5)"
+     ],
+     "sentences": []
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"To carry the lantern\" is not answered (step 5)"
+     ],
+     "sentences": []
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"Lantern wheel\" is not answered (step 5)"
+     ],
+     "sentences": []
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "an",
+    "and",
+    "arch",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "in",
+    "it",
+    "keeps",
+    "let",
+    "light",
+    "lighthouse",
+    "obs",
+    "open",
+    "roof",
+    "set",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "to",
+    "turret",
+    "twice",
+    "upon",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "no entry",
+  "result": {
+   "word": "zzyzx",
+   "cleared": false,
+   "reasons": [
+    "no entry for \"zzyzx\" in the loaded dictionaries; nothing is cleared"
+   ],
+   "notes": [],
+   "senses": [],
+   "idioms": [],
+   "children": [],
+   "not_in_ledger": []
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "skip a plain sense",
+  "result": {
+   "word": "glim",
+   "cleared": false,
+   "reasons": [
+    "no context is given: give the line the word was met in (step 2)",
+    "\"fits\" does not name the definition that fits the context (step 2)",
+    "sense 1.1 is not labelled technical, obsolete or archaic; it must be cleared",
+    "sense 1.2 is not labelled technical, obsolete or archaic; it must be cleared"
+   ],
+   "notes": [
+    "no derivation is given by the loaded dictionaries; look it up in a larger dictionary"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.1 is not labelled technical, obsolete or archaic; it must be cleared"
+     ],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.2 is not labelled technical, obsolete or archaic; it must be cleared"
+     ],
+     "sentences": []
+    }
+   ],
+   "idioms": [],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "brightness",
+    "candle",
+    "faint",
+    "light",
+    "or",
+    "shine",
+    "slang"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "skip the sense that fits",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "sense 1.2 fits the context; it cannot be skipped"
+   ],
+   "notes": [
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.2 fits the context; it cannot be skipped"
+     ],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "an",
+    "and",
+    "arch",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "in",
+    "it",
+    "keeps",
+    "let",
+    "light",
+    "open",
+    "roof",
+    "set",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "to",
+    "turret",
+    "twice",
+    "upon",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "every sense skipped",
+  "result": {
+   "word": "lanthorn",
+   "cleared": false,
+   "reasons": [
+    "no context is given: give the line the word was met in (step 2)",
+    "\"fits\" does not name the definition that fits the context (step 2)",
+    "every sense was skipped; clear at least the one that fits"
+   ],
+   "notes": [
+    "sense 1.1 skipped: labelled [Obs.] (step 3)",
+    "no derivation is given by the loaded dictionaries; look it up in a larger dictionary"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [],
+   "children": [],
+   "not_in_ledger": []
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "derivation not read",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "the derivation is not marked cleared (step 4)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "notes not read",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "the usage notes and synonyms are not marked cleared (step 6)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "concept not clear",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "sense 1.1: concept_clear is not true; make more sentences until the meaning is clear (step 2)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "REJECT",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [
+      "sense 1.1: concept_clear is not true; make more sentences until the meaning is clear (step 2)"
+     ],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "idiom missing and idiom wrongly skipped",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "idiom \"Lantern fly\" is not answered (step 5)",
+    "idiom \"To carry the lantern\" is not answered (step 5)",
+    "idiom \"Lantern wheel\" cannot be skipped; the idioms of the word are cleared as well (step 5)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"Lantern fly\" is not answered (step 5)"
+     ],
+     "sentences": []
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"To carry the lantern\" is not answered (step 5)"
+     ],
+     "sentences": []
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"Lantern wheel\" cannot be skipped; the idioms of the word are cleared as well (step 5)"
+     ],
+     "sentences": []
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "inside word not cleared",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "the word \"wick\", found inside a definition, is not cleared (step 7)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "inside word in ledger",
+  "result": {
+   "word": "lantern",
+   "cleared": true,
+   "reasons": [],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": [
+   "lantern",
+   "wick"
+  ]
+ },
+ {
+  "name": "inside word cleared by child",
+  "result": {
+   "word": "lantern",
+   "cleared": true,
+   "reasons": [],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [
+    {
+     "word": "wick",
+     "cleared": true,
+     "reasons": [],
+     "notes": [],
+     "senses": [
+      {
+       "entry": 1,
+       "n": 1,
+       "verdict": "PASS",
+       "accepted": 3,
+       "needed": 3,
+       "reasons": [],
+       "sentences": [
+        {
+         "i": 1,
+         "ok": true,
+         "reasons": []
+        },
+        {
+         "i": 2,
+         "ok": true,
+         "reasons": []
+        },
+        {
+         "i": 3,
+         "ok": true,
+         "reasons": []
+        }
+       ]
+      }
+     ],
+     "idioms": [],
+     "children": [],
+     "not_in_ledger": [
+      "a",
+      "band",
+      "candle",
+      "draws",
+      "flame",
+      "lamp",
+      "loose",
+      "of",
+      "oil",
+      "or",
+      "that",
+      "the",
+      "threads",
+      "to",
+      "up"
+     ]
+    }
+   ],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": [
+   "lantern",
+   "wick"
+  ]
+ },
+ {
+  "name": "child fails so parent fails",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "the word \"wick\", found inside a definition, is not cleared (step 7)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [
+    {
+     "word": "wick",
+     "cleared": false,
+     "reasons": [
+      "sentence 1 is too short to show the word in use",
+      "sense 1.1 needs at least 3 accepted sentences (has 0)",
+      "the derivation is not marked cleared (step 4)"
+     ],
+     "notes": [],
+     "senses": [
+      {
+       "entry": 1,
+       "n": 1,
+       "verdict": "REJECT",
+       "accepted": 0,
+       "needed": 3,
+       "reasons": [
+        "sentence 1 is too short to show the word in use",
+        "sense 1.1 needs at least 3 accepted sentences (has 0)"
+       ],
+       "sentences": [
+        {
+         "i": 1,
+         "ok": false,
+         "reasons": [
+          "is too short to show the word in use"
+         ]
+        }
+       ]
+      }
+     ],
+     "idioms": [],
+     "children": [],
+     "not_in_ledger": [
+      "a",
+      "band",
+      "candle",
+      "draws",
+      "flame",
+      "lamp",
+      "loose",
+      "of",
+      "oil",
+      "or",
+      "that",
+      "the",
+      "threads",
+      "to",
+      "up"
+     ]
+    }
+   ],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "child is the word itself",
+  "result": {
+   "word": "lantern",
+   "cleared": true,
+   "reasons": [],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [
+    {
+     "word": "lantern",
+     "cleared": false,
+     "reasons": [
+      "\"lantern\" is already being cleared above it; a word cannot wait on itself"
+     ],
+     "notes": [],
+     "senses": [],
+     "idioms": [],
+     "children": [],
+     "not_in_ledger": []
+    }
+   ],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": [
+   "lantern"
+  ]
+ },
+ {
+  "name": "unknown sense and sentence reused",
+  "result": {
+   "word": "glim",
+   "cleared": false,
+   "reasons": [
+    "sense 2.9 is not in the dictionary entry",
+    "no context is given: give the line the word was met in (step 2)",
+    "\"fits\" does not name the definition that fits the context (step 2)",
+    "sentence 1 was already used for sense 1.1",
+    "sense 1.2 needs at least 3 accepted sentences (has 2)"
+   ],
+   "notes": [
+    "no derivation is given by the loaded dictionaries; look it up in a larger dictionary"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "REJECT",
+     "accepted": 2,
+     "needed": 3,
+     "reasons": [
+      "sentence 1 was already used for sense 1.1",
+      "sense 1.2 needs at least 3 accepted sentences (has 2)"
+     ],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": false,
+       "reasons": [
+        "was already used for sense 1.1"
+       ]
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "idioms": [],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "brightness",
+    "candle",
+    "faint",
+    "light",
+    "or",
+    "shine",
+    "slang"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "context without fits",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "\"fits\" does not name the definition that fits the context (step 2)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "wrong types everywhere",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "no context is given: give the line the word was met in (step 2)",
+    "\"fits\" does not name the definition that fits the context (step 2)",
+    "sense 1.1 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic",
+    "sense 1.2 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic",
+    "sense 1.3 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic",
+    "the derivation is not marked cleared (step 4)",
+    "idiom \"Lantern jaws\" is not answered (step 5)",
+    "idiom \"Lantern fly\" is not answered (step 5)",
+    "idiom \"To carry the lantern\" is not answered (step 5)",
+    "idiom \"Lantern wheel\" is not answered (step 5)",
+    "the usage notes and synonyms are not marked cleared (step 6)"
+   ],
+   "notes": [],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.1 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic"
+     ],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.2 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic"
+     ],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sense 1.3 is not answered: give sentences, or skip it if it is labelled technical, obsolete or archaic"
+     ],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"Lantern jaws\" is not answered (step 5)"
+     ],
+     "sentences": []
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"Lantern fly\" is not answered (step 5)"
+     ],
+     "sentences": []
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"To carry the lantern\" is not answered (step 5)"
+     ],
+     "sentences": []
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "idiom \"Lantern wheel\" is not answered (step 5)"
+     ],
+     "sentences": []
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "an",
+    "and",
+    "arch",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "in",
+    "it",
+    "keeps",
+    "let",
+    "light",
+    "lighthouse",
+    "obs",
+    "open",
+    "roof",
+    "set",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "to",
+    "turret",
+    "twice",
+    "upon",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "a plural in a sentence is another word",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "sentence 3 does not use the word \"LANTERN\" itself (another form of it is another word)",
+    "sense 1.1 needs at least 3 accepted sentences (has 2)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "REJECT",
+     "accepted": 2,
+     "needed": 3,
+     "reasons": [
+      "sentence 3 does not use the word \"LANTERN\" itself (another form of it is another word)",
+      "sense 1.1 needs at least 3 accepted sentences (has 2)"
+     ],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": false,
+       "reasons": [
+        "does not use the word \"LANTERN\" itself (another form of it is another word)"
+       ]
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "no context given",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "no context is given: give the line the word was met in (step 2)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "idiom not used as printed",
+  "result": {
+   "word": "lantern",
+   "cleared": false,
+   "reasons": [
+    "idiom \"To carry the lantern\" sentence 1 does not use the word \"To carry the lantern\" itself (another form of it is another word)",
+    "idiom \"To carry the lantern\" needs at least 3 accepted sentences (has 2)"
+   ],
+   "notes": [
+    "sense 1.2 skipped: labelled (Arch.) (step 3)",
+    "sense 1.3 skipped: labelled [Obs.] (step 3)"
+   ],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "entry": 1,
+     "n": 2,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    },
+    {
+     "entry": 1,
+     "n": 3,
+     "verdict": "SKIP",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [],
+     "sentences": []
+    }
+   ],
+   "idioms": [
+    {
+     "phrase": "Lantern jaws",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern fly",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "To carry the lantern",
+     "verdict": "REJECT",
+     "accepted": 2,
+     "needed": 3,
+     "reasons": [
+      "idiom \"To carry the lantern\" sentence 1 does not use the word \"To carry the lantern\" itself (another form of it is another word)",
+      "idiom \"To carry the lantern\" needs at least 3 accepted sentences (has 2)"
+     ],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": false,
+       "reasons": [
+        "does not use the word \"To carry the lantern\" itself (another form of it is another word)"
+       ]
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    },
+    {
+     "phrase": "Lantern wheel",
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "children": [],
+   "not_in_ledger": [
+    "a",
+    "and",
+    "case",
+    "clear",
+    "fixture",
+    "from",
+    "his",
+    "holds",
+    "it",
+    "keeps",
+    "light",
+    "sides",
+    "swung",
+    "that",
+    "the",
+    "twice",
+    "watchman",
+    "wind",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "like cleared with like",
+  "result": {
+   "word": "like",
+   "cleared": true,
+   "reasons": [],
+   "notes": [],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "idioms": [],
+   "children": [],
+   "not_in_ledger": [
+    "be",
+    "enjoy",
+    "pleased",
+    "to",
+    "with"
+   ]
+  },
+  "ledger_after": [
+   "like"
+  ]
+ },
+ {
+  "name": "likely is not like",
+  "result": {
+   "word": "like",
+   "cleared": false,
+   "reasons": [
+    "sentence 1 does not use the word \"LIKE\" itself (another form of it is another word)",
+    "sentence 2 does not use the word \"LIKE\" itself (another form of it is another word)",
+    "sentence 3 does not use the word \"LIKE\" itself (another form of it is another word)",
+    "sense 1.1 needs at least 3 accepted sentences (has 0)"
+   ],
+   "notes": [],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "REJECT",
+     "accepted": 0,
+     "needed": 3,
+     "reasons": [
+      "sentence 1 does not use the word \"LIKE\" itself (another form of it is another word)",
+      "sentence 2 does not use the word \"LIKE\" itself (another form of it is another word)",
+      "sentence 3 does not use the word \"LIKE\" itself (another form of it is another word)",
+      "sense 1.1 needs at least 3 accepted sentences (has 0)"
+     ],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": false,
+       "reasons": [
+        "does not use the word \"LIKE\" itself (another form of it is another word)"
+       ]
+      },
+      {
+       "i": 2,
+       "ok": false,
+       "reasons": [
+        "does not use the word \"LIKE\" itself (another form of it is another word)"
+       ]
+      },
+      {
+       "i": 3,
+       "ok": false,
+       "reasons": [
+        "does not use the word \"LIKE\" itself (another form of it is another word)"
+       ]
+      }
+     ]
+    }
+   ],
+   "idioms": [],
+   "children": [],
+   "not_in_ledger": [
+    "be",
+    "enjoy",
+    "pleased",
+    "to",
+    "with"
+   ]
+  },
+  "ledger_after": []
+ },
+ {
+  "name": "likely cleared as its own word",
+  "result": {
+   "word": "likely",
+   "cleared": true,
+   "reasons": [],
+   "notes": [],
+   "senses": [
+    {
+     "entry": 1,
+     "n": 1,
+     "verdict": "PASS",
+     "accepted": 3,
+     "needed": 3,
+     "reasons": [],
+     "sentences": [
+      {
+       "i": 1,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 2,
+       "ok": true,
+       "reasons": []
+      },
+      {
+       "i": 3,
+       "ok": true,
+       "reasons": []
+      }
+     ]
+    }
+   ],
+   "idioms": [],
+   "children": [],
+   "not_in_ledger": [
+    "be",
+    "expected",
+    "having",
+    "probable",
+    "reason",
+    "to"
+   ]
+  },
+  "ledger_after": [
+   "likely"
+  ]
+ }
+]

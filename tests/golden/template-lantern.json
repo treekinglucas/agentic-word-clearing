@@ -1,0 +1,75 @@
+{
+ "awc": 1,
+ "user": "tester",
+ "word": "lantern",
+ "context": "",
+ "fits": null,
+ "senses": [
+  {
+   "entry": 1,
+   "n": 1,
+   "text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+   "skippable": false,
+   "skip": false,
+   "sentences": [],
+   "concept_clear": false
+  },
+  {
+   "entry": 1,
+   "n": 2,
+   "text": "(Arch.) An open turret set upon a roof to let in light. Fixture.",
+   "skippable": true,
+   "skip": false,
+   "sentences": [],
+   "concept_clear": false
+  },
+  {
+   "entry": 1,
+   "n": 3,
+   "text": "A lighthouse. [Obs.]",
+   "skippable": true,
+   "skip": false,
+   "sentences": [],
+   "concept_clear": false
+  }
+ ],
+ "derivation": [
+  "F. lanterne, L. lanterna, fr. Gr."
+ ],
+ "derivation_cleared": false,
+ "idioms": [
+  {
+   "phrase": "Lantern jaws",
+   "text": "long thin jaws.",
+   "sentences": [],
+   "concept_clear": false
+  },
+  {
+   "phrase": "Lantern fly",
+   "text": "(Zoöl.), a large insect once thought to give light.",
+   "sentences": [],
+   "concept_clear": false
+  },
+  {
+   "phrase": "To carry the lantern",
+   "text": "to go first and show the way",
+   "sentences": [],
+   "concept_clear": false
+  },
+  {
+   "phrase": "Lantern wheel",
+   "text": "a small wheel made of two disks joined by bars.",
+   "sentences": [],
+   "concept_clear": false
+  }
+ ],
+ "notes": [
+  "The older spelling lanthorn came from the horn once used for the sides."
+ ],
+ "synonyms": [
+  "Lamp; light; torch."
+ ],
+ "notes_cleared": false,
+ "inside_words": [],
+ "children": []
+}

@@ -1,0 +1,369 @@
+[
+ {
+  "word": "lantern",
+  "result": {
+   "word": "lantern",
+   "key": "lantern",
+   "matched_as": "headword",
+   "entries": [
+    {
+     "key": "lantern",
+     "headword": "LANTERN",
+     "pos": "n.",
+     "derivation": "F. lanterne, L. lanterna, fr. Gr.",
+     "senses": [
+      {
+       "n": 1,
+       "text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+       "labels": [],
+       "skippable": false
+      },
+      {
+       "n": 2,
+       "text": "(Arch.) An open turret set upon a roof to let in light. Fixture.",
+       "labels": [
+        "(Arch.)"
+       ],
+       "skippable": true
+      },
+      {
+       "n": 3,
+       "text": "A lighthouse. [Obs.]",
+       "labels": [
+        "[Obs.]"
+       ],
+       "skippable": true
+      }
+     ],
+     "idioms": [
+      {
+       "phrase": "Lantern jaws",
+       "text": "long thin jaws.",
+       "labels": [],
+       "skippable": false
+      },
+      {
+       "phrase": "Lantern fly",
+       "text": "(Zoöl.), a large insect once thought to give light.",
+       "labels": [
+        "(Zoöl.)"
+       ],
+       "skippable": true
+      },
+      {
+       "phrase": "To carry the lantern",
+       "text": "to go first and show the way",
+       "labels": [],
+       "skippable": false
+      },
+      {
+       "phrase": "Lantern wheel",
+       "text": "a small wheel made of two disks joined by bars.",
+       "labels": [],
+       "skippable": false
+      }
+     ],
+     "notes": [
+      "The older spelling lanthorn came from the horn once used for the sides."
+     ],
+     "synonyms": [
+      "Lamp; light; torch."
+     ],
+     "entry": 1
+    }
+   ]
+  }
+ },
+ {
+  "word": "Lanterns",
+  "result": {
+   "word": "Lanterns",
+   "key": "lanterns",
+   "matched_as": "base form: lantern",
+   "entries": [
+    {
+     "key": "lantern",
+     "headword": "LANTERN",
+     "pos": "n.",
+     "derivation": "F. lanterne, L. lanterna, fr. Gr.",
+     "senses": [
+      {
+       "n": 1,
+       "text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+       "labels": [],
+       "skippable": false
+      },
+      {
+       "n": 2,
+       "text": "(Arch.) An open turret set upon a roof to let in light. Fixture.",
+       "labels": [
+        "(Arch.)"
+       ],
+       "skippable": true
+      },
+      {
+       "n": 3,
+       "text": "A lighthouse. [Obs.]",
+       "labels": [
+        "[Obs.]"
+       ],
+       "skippable": true
+      }
+     ],
+     "idioms": [
+      {
+       "phrase": "Lantern jaws",
+       "text": "long thin jaws.",
+       "labels": [],
+       "skippable": false
+      },
+      {
+       "phrase": "Lantern fly",
+       "text": "(Zoöl.), a large insect once thought to give light.",
+       "labels": [
+        "(Zoöl.)"
+       ],
+       "skippable": true
+      },
+      {
+       "phrase": "To carry the lantern",
+       "text": "to go first and show the way",
+       "labels": [],
+       "skippable": false
+      },
+      {
+       "phrase": "Lantern wheel",
+       "text": "a small wheel made of two disks joined by bars.",
+       "labels": [],
+       "skippable": false
+      }
+     ],
+     "notes": [
+      "The older spelling lanthorn came from the horn once used for the sides."
+     ],
+     "synonyms": [
+      "Lamp; light; torch."
+     ],
+     "entry": 1
+    }
+   ]
+  }
+ },
+ {
+  "word": "GLIMM",
+  "result": {
+   "word": "GLIMM",
+   "key": "glimm",
+   "matched_as": "headword",
+   "entries": [
+    {
+     "key": "glimm",
+     "headword": "GLIM; GLIMM",
+     "pos": "n.",
+     "derivation": null,
+     "senses": [
+      {
+       "n": 1,
+       "text": "Brightness; a faint shine.",
+       "labels": [],
+       "skippable": false
+      },
+      {
+       "n": 2,
+       "text": "A light or a candle. [Slang]",
+       "labels": [],
+       "skippable": false
+      }
+     ],
+     "idioms": [],
+     "notes": [],
+     "synonyms": [],
+     "entry": 1
+    }
+   ]
+  }
+ },
+ {
+  "word": "trimmed",
+  "result": {
+   "word": "trimmed",
+   "key": "trimmed",
+   "matched_as": null,
+   "entries": []
+  }
+ },
+ {
+  "word": "wick's",
+  "result": {
+   "word": "wick's",
+   "key": "wick's",
+   "matched_as": null,
+   "entries": []
+  }
+ },
+ {
+  "word": "abc",
+  "result": {
+   "word": "abc",
+   "key": "abc",
+   "matched_as": null,
+   "entries": []
+  }
+ },
+ {
+  "word": "to carry the lantern",
+  "result": {
+   "word": "to carry the lantern",
+   "key": "to carry the lantern",
+   "matched_as": null,
+   "entries": []
+  }
+ },
+ {
+  "word": "a",
+  "result": {
+   "word": "a",
+   "key": "a",
+   "matched_as": "headword",
+   "entries": [
+    {
+     "key": "a",
+     "headword": "A",
+     "pos": null,
+     "derivation": null,
+     "senses": [
+      {
+       "n": 1,
+       "text": "The first letter of the English alphabet.",
+       "labels": [],
+       "skippable": false
+      },
+      {
+       "n": 2,
+       "text": "(Mus.) The name of the sixth tone of the scale.",
+       "labels": [
+        "(Mus.)"
+       ],
+       "skippable": true
+      }
+     ],
+     "idioms": [],
+     "notes": [],
+     "synonyms": [],
+     "entry": 1
+    }
+   ]
+  }
+ },
+ {
+  "word": "like",
+  "result": {
+   "word": "like",
+   "key": "like",
+   "matched_as": "headword",
+   "entries": [
+    {
+     "key": "like",
+     "headword": "LIKE",
+     "pos": "v. t.",
+     "derivation": "OE. liken to please, AS. lician.",
+     "senses": [
+      {
+       "n": 1,
+       "text": "To be pleased with; to enjoy.",
+       "labels": [],
+       "skippable": false
+      }
+     ],
+     "idioms": [],
+     "notes": [],
+     "synonyms": [],
+     "entry": 1
+    }
+   ]
+  }
+ },
+ {
+  "word": "likely",
+  "result": {
+   "word": "likely",
+   "key": "likely",
+   "matched_as": "headword",
+   "entries": [
+    {
+     "key": "likely",
+     "headword": "LIKELY",
+     "pos": "a.",
+     "derivation": "That is, like-like.",
+     "senses": [
+      {
+       "n": 1,
+       "text": "Having reason to be expected; probable.",
+       "labels": [],
+       "skippable": false
+      }
+     ],
+     "idioms": [],
+     "notes": [],
+     "synonyms": [],
+     "entry": 1
+    }
+   ]
+  }
+ },
+ {
+  "word": "likes",
+  "result": {
+   "word": "likes",
+   "key": "likes",
+   "matched_as": "base form: like",
+   "entries": [
+    {
+     "key": "like",
+     "headword": "LIKE",
+     "pos": "v. t.",
+     "derivation": "OE. liken to please, AS. lician.",
+     "senses": [
+      {
+       "n": 1,
+       "text": "To be pleased with; to enjoy.",
+       "labels": [],
+       "skippable": false
+      }
+     ],
+     "idioms": [],
+     "notes": [],
+     "synonyms": [],
+     "entry": 1
+    }
+   ]
+  }
+ },
+ {
+  "word": "liked",
+  "result": {
+   "word": "liked",
+   "key": "liked",
+   "matched_as": null,
+   "entries": []
+  }
+ },
+ {
+  "word": "liking",
+  "result": {
+   "word": "liking",
+   "key": "liking",
+   "matched_as": null,
+   "entries": []
+  }
+ },
+ {
+  "word": "likeness",
+  "result": {
+   "word": "likeness",
+   "key": "likeness",
+   "matched_as": null,
+   "entries": []
+  }
+ }
+]

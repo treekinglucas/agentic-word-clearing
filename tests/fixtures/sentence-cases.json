@@ -1,0 +1,182 @@
+[
+ {
+  "name": "two real sentences pass and a plural is refused",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "She hung the lantern by the barn door before dark.",
+   "Our lantern ran out of oil halfway up the trail.",
+   "Two lanterns glowed on the porch all through the storm."
+  ]
+ },
+ {
+  "name": "too short",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "Lantern good.",
+   "Nice lantern here."
+  ]
+ },
+ {
+  "name": "word missing",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "She carried a lamp out to the barn at night."
+  ]
+ },
+ {
+  "name": "thin",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "I like the lantern.",
+   "This is my own lantern."
+  ]
+ },
+ {
+  "name": "restated by overlap",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "A lantern holds a light in a case with clear sides."
+  ]
+ },
+ {
+  "name": "copied run from definition",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "My lantern is a case with clear sides that holds a light, said the old sailor to me."
+  ]
+ },
+ {
+  "name": "copied from the quotation",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "At midnight the watchman swung his lantern twice and then went home."
+  ]
+ },
+ {
+  "name": "copied from context",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "context": "He trimmed the lantern and set it on the long oak table.",
+  "sentences": [
+   "He trimmed the lantern and set it on the long shelf."
+  ]
+ },
+ {
+  "name": "definition frames",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "A lantern is a small portable lamp.",
+   "Lantern: something bright that you carry outdoors.",
+   "Lantern means a lamp that you carry around outside.",
+   "Lantern is when you carry a lamp around outside."
+  ]
+ },
+ {
+  "name": "mentions",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "The word lantern came up twice in the story.",
+   "By lantern we mean the lamp the miners carried.",
+   "The meaning of lantern was hard for him."
+  ]
+ },
+ {
+  "name": "is with a verb is a use",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "The lantern is broken and nobody fixed it."
+  ]
+ },
+ {
+  "name": "repeats and one word changed",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   "I saw a lantern today in town.",
+   "I saw a lantern yesterday in town.",
+   "I saw a lantern today in town!",
+   "Grandfather kept a brass lantern in the cellar for years."
+  ]
+ },
+ {
+  "name": "function word a",
+  "word": "A",
+  "sense_text": "The first letter of the English alphabet.",
+  "sentences": [
+   "Her name begins with a capital A on the card.",
+   "As he said, nothing was written there."
+  ]
+ },
+ {
+  "name": "other forms of a verb are other words",
+  "word": "WITHHOLD",
+  "sense_text": "To hold back; to keep from action.",
+  "sentences": [
+   "He withheld the report until the count was finished.",
+   "They are withholding payment until the roof is fixed.",
+   "Good clerks never withhold a report from the office."
+  ]
+ },
+ {
+  "name": "phrase must stand as printed",
+  "word": "To carry the lantern",
+  "sense_text": "to go first and show the way",
+  "sentences": [
+   "On the night hike Maria carried the lantern for the whole troop.",
+   "The lantern was heavy and she carried nothing else.",
+   "Somebody has to carry the lantern on a new trail.",
+   "Maria will carry the old lantern for the troop tonight."
+  ]
+ },
+ {
+  "name": "a longer word is another word",
+  "word": "BUT",
+  "sense_text": "Except; besides; save.",
+  "sentences": [
+   "Please pass the butter across the table now.",
+   "Everyone but the youngest climber reached the top."
+  ]
+ },
+ {
+  "name": "non-string and empty",
+  "word": "LANTERN",
+  "sense_text": "A case with clear sides that holds a light and keeps the wind from it. The watchman swung his lantern twice. Fixture.",
+  "sentences": [
+   5,
+   "",
+   null,
+   "She hung the lantern by the barn door before dark."
+  ]
+ },
+ {
+  "name": "likely is not like",
+  "word": "LIKE",
+  "sense_text": "To be pleased with; to enjoy.",
+  "context": "Do the children like the new teacher?",
+  "sentences": [
+   "It is likely to rain before the hike ends.",
+   "She liked the first song on the record best.",
+   "He likes strong coffee early in the morning.",
+   "Her liking for old maps filled the whole house.",
+   "I like the smell of rain on dry ground.",
+   "My sisters like long walks after supper."
+  ]
+ },
+ {
+  "name": "possessive is refused",
+  "word": "LANTERN",
+  "sentences": [
+   "The lantern's glass cracked in the cold night air."
+  ]
+ }
+]

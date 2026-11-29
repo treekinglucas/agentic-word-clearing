@@ -1,0 +1,282 @@
+[
+ {
+  "word": "lantern",
+  "token": "lantern",
+  "is_the_word": true
+ },
+ {
+  "word": "Lantern",
+  "token": "lantern",
+  "is_the_word": true
+ },
+ {
+  "word": "LANTERN",
+  "token": "Lantern",
+  "is_the_word": true
+ },
+ {
+  "word": "abbé",
+  "token": "abbe",
+  "is_the_word": true
+ },
+ {
+  "word": "a",
+  "token": "a",
+  "is_the_word": true
+ },
+ {
+  "word": "like",
+  "token": "like",
+  "is_the_word": true
+ },
+ {
+  "word": "likely",
+  "token": "likely",
+  "is_the_word": true
+ },
+ {
+  "word": "or",
+  "token": "or",
+  "is_the_word": true
+ },
+ {
+  "word": "слово",
+  "token": "слово",
+  "is_the_word": true
+ },
+ {
+  "word": "like",
+  "token": "likely",
+  "is_the_word": false
+ },
+ {
+  "word": "like",
+  "token": "likeness",
+  "is_the_word": false
+ },
+ {
+  "word": "like",
+  "token": "likes",
+  "is_the_word": false
+ },
+ {
+  "word": "like",
+  "token": "liked",
+  "is_the_word": false
+ },
+ {
+  "word": "like",
+  "token": "liking",
+  "is_the_word": false
+ },
+ {
+  "word": "like",
+  "token": "alike",
+  "is_the_word": false
+ },
+ {
+  "word": "like",
+  "token": "unlike",
+  "is_the_word": false
+ },
+ {
+  "word": "likely",
+  "token": "like",
+  "is_the_word": false
+ },
+ {
+  "word": "act",
+  "token": "action",
+  "is_the_word": false
+ },
+ {
+  "word": "locate",
+  "token": "location",
+  "is_the_word": false
+ },
+ {
+  "word": "happy",
+  "token": "happily",
+  "is_the_word": false
+ },
+ {
+  "word": "happy",
+  "token": "happiness",
+  "is_the_word": false
+ },
+ {
+  "word": "inform",
+  "token": "information",
+  "is_the_word": false
+ },
+ {
+  "word": "simple",
+  "token": "simply",
+  "is_the_word": false
+ },
+ {
+  "word": "create",
+  "token": "creation",
+  "is_the_word": false
+ },
+ {
+  "word": "lantern",
+  "token": "lanterns",
+  "is_the_word": false
+ },
+ {
+  "word": "lantern",
+  "token": "lantern's",
+  "is_the_word": false
+ },
+ {
+  "word": "chimney",
+  "token": "chimneys",
+  "is_the_word": false
+ },
+ {
+  "word": "life",
+  "token": "lives",
+  "is_the_word": false
+ },
+ {
+  "word": "study",
+  "token": "studies",
+  "is_the_word": false
+ },
+ {
+  "word": "datum",
+  "token": "data",
+  "is_the_word": false
+ },
+ {
+  "word": "phenomenon",
+  "token": "phenomena",
+  "is_the_word": false
+ },
+ {
+  "word": "trim",
+  "token": "trimmed",
+  "is_the_word": false
+ },
+ {
+  "word": "trim",
+  "token": "trimming",
+  "is_the_word": false
+ },
+ {
+  "word": "run",
+  "token": "running",
+  "is_the_word": false
+ },
+ {
+  "word": "run",
+  "token": "ran",
+  "is_the_word": false
+ },
+ {
+  "word": "withhold",
+  "token": "withheld",
+  "is_the_word": false
+ },
+ {
+  "word": "have",
+  "token": "has",
+  "is_the_word": false
+ },
+ {
+  "word": "be",
+  "token": "being",
+  "is_the_word": false
+ },
+ {
+  "word": "be",
+  "token": "is",
+  "is_the_word": false
+ },
+ {
+  "word": "lie",
+  "token": "lying",
+  "is_the_word": false
+ },
+ {
+  "word": "see",
+  "token": "seeing",
+  "is_the_word": false
+ },
+ {
+  "word": "on",
+  "token": "only",
+  "is_the_word": false
+ },
+ {
+  "word": "but",
+  "token": "butter",
+  "is_the_word": false
+ },
+ {
+  "word": "a",
+  "token": "as",
+  "is_the_word": false
+ },
+ {
+  "word": "a",
+  "token": "an",
+  "is_the_word": false
+ },
+ {
+  "word": "wick",
+  "token": "wicked",
+  "is_the_word": false
+ },
+ {
+  "word": "he",
+  "token": "her",
+  "is_the_word": false
+ },
+ {
+  "word": "not",
+  "token": "notion",
+  "is_the_word": false
+ },
+ {
+  "word": "pig",
+  "token": "pigment",
+  "is_the_word": false
+ },
+ {
+  "word": "us",
+  "token": "used",
+  "is_the_word": false
+ },
+ {
+  "word": "numb",
+  "token": "number",
+  "is_the_word": false
+ },
+ {
+  "word": "the",
+  "token": "then",
+  "is_the_word": false
+ },
+ {
+  "word": "it",
+  "token": "its",
+  "is_the_word": false
+ },
+ {
+  "word": "to",
+  "token": "toes",
+  "is_the_word": false
+ },
+ {
+  "word": "",
+  "token": "",
+  "is_the_word": false
+ },
+ {
+  "word": "lantern",
+  "token": "",
+  "is_the_word": false
+ }
+]
