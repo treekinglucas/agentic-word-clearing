@@ -473,7 +473,7 @@ fn t25_clear_resumes_from_saved_progress() {
     let first = run(&t, &["clear", "wick"], Some("The lamp went out because its wick was wet.\n1.1\n\n"));
     assert_eq!(first.status.code(), Some(4));
     assert!(String::from_utf8_lossy(&first.stdout).contains("your progress is saved"));
-    let state_path = format!("{}/state/default/wick.json", t.path());
+    let state_path = format!("{}/state/default/mini-wick.json", t.path());
     let state: Value = serde_json::from_str(&fs::read_to_string(&state_path).unwrap()).unwrap();
     assert_eq!(
         state.get("done").unwrap(),
@@ -524,11 +524,11 @@ fn t26_bad_state_is_set_aside() {
     import_mini(&t);
     let state_dir = t.dir.join("state").join("default");
     fs::create_dir_all(&state_dir).unwrap();
-    fs::write(state_dir.join("wick.json"), "not json").unwrap();
+    fs::write(state_dir.join("mini-wick.json"), "not json").unwrap();
     let input = format!("{WICK_CONTEXT}\n1.1\n\n{WICK_SENTENCES}");
     let output = run(&t, &["clear", "wick"], Some(&input));
     assert!(String::from_utf8_lossy(&output.stdout).contains("set aside"));
-    assert!(state_dir.join("wick.json.bad").exists());
+    assert!(state_dir.join("mini-wick.json.bad").exists());
 }
 
 #[test]

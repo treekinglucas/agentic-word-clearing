@@ -64,6 +64,10 @@ pub struct EntryOut {
     pub record: Record,
     pub entry: usize,
     pub dictionary: String,
+    /// The dictionary a derivation was taken from, when the chosen one had
+    /// none. Left out of the JSON when the entry's own dictionary has one.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub derivation_source: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -276,6 +280,7 @@ pub fn lookup_streaming(word: &str, paths: &[PathBuf]) -> AwcResult<Lookup> {
                 record,
                 entry,
                 dictionary,
+                derivation_source: None,
             });
         }
         break;
@@ -315,6 +320,7 @@ pub fn lookup_records(word: &str, records: &[Record], dict_name: &str) -> Lookup
             record: r.clone(),
             entry: i + 1,
             dictionary: dict_name.to_string(),
+            derivation_source: None,
         })
         .collect();
     Lookup {
@@ -353,6 +359,11 @@ pub struct Template {
     pub fits: Option<Value>,
     pub senses: Vec<TemplateSense>,
     pub derivation: Vec<String>,
+    /// Set only when the derivation came from another dictionary. Left out of
+    /// the JSON otherwise, so an entry that has its own derivation keeps the
+    /// form unchanged.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub derivation_source: Option<String>,
     pub derivation_cleared: bool,
     pub idioms: Vec<TemplateIdiom>,
     pub notes: Vec<String>,
@@ -368,11 +379,21 @@ pub fn template(word: &str, records: &[Record], user: &str, dict_name: &str) -> 
 }
 
 pub fn template_from_lookup(found: &Lookup, user: &str) -> Template {
+    template_from_lookup_with_sources(found, user)
+}
+
+/// The same form, carrying the dictionary a derivation was taken from when
+/// the chosen dictionary has none.
+pub fn template_from_lookup_with_sources(found: &Lookup, user: &str) -> Template {
     let mut senses = Vec::new();
     let mut idioms = Vec::new();
     let mut derivation = Vec::new();
     let mut notes = Vec::new();
     let mut synonyms = Vec::new();
+    let derivation_source = found
+        .entries
+        .iter()
+        .find_map(|e| e.derivation_source.clone());
     for e in &found.entries {
         for s in &e.record.senses {
             senses.push(TemplateSense {
@@ -407,6 +428,7 @@ pub fn template_from_lookup(found: &Lookup, user: &str) -> Template {
         fits: None,
         senses,
         derivation,
+        derivation_source,
         derivation_cleared: false,
         idioms,
         notes,

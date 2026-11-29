@@ -333,9 +333,15 @@ pub fn evaluate_with(
         res.reasons
             .push("every sense was skipped; clear at least the one that fits".to_string());
     }
+    // A derivation may have come from another dictionary and be carried on
+    // the form; the step is done only when it was read.
     let has_derivation = entries
         .iter()
-        .any(|e| e.record.derivation.as_ref().is_some_and(|d| !d.is_empty()));
+        .any(|e| e.record.derivation.as_ref().is_some_and(|d| !d.is_empty()))
+        || form
+            .get("derivation")
+            .and_then(|d| d.as_array())
+            .is_some_and(|list| !list.is_empty());
     if has_derivation {
         if form.get("derivation_cleared") != Some(&Value::Bool(true)) {
             res.reasons

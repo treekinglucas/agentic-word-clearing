@@ -12,14 +12,19 @@
 
 pub mod checker;
 pub mod clearing;
+pub mod derivations;
+pub mod dictionaries;
 pub mod dict;
 pub mod error;
 pub mod forms;
 pub mod ledger;
 pub mod settings;
+pub mod simplewikt;
 pub mod tables;
 pub mod text;
 pub mod time;
 pub mod ui;
 pub mod walk;
 pub mod webster;
+pub mod wikitext;
+pub mod wiktionary;

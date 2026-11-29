@@ -102,12 +102,19 @@ pub fn lookup_human(found: &Lookup, dictionary_names: &[String]) -> String {
             out.push_str(&wrap_line(&line, "  "));
             out.push('\n');
         }
-        match &entry.record.derivation {
-            Some(d) => {
+        match (&entry.record.derivation, &entry.derivation_source) {
+            (Some(d), Some(source)) => {
+                out.push_str(&wrap_line(
+                    &format!("  derivation (from {source}): {d}"),
+                    "  ",
+                ));
+                out.push('\n');
+            }
+            (Some(d), None) => {
                 out.push_str(&wrap_line(&format!("  derivation: {d}"), "  "));
                 out.push('\n');
             }
-            None => out.push_str("  derivation: none given in this dictionary\n"),
+            (None, _) => out.push_str("  derivation: none given in this dictionary\n"),
         }
         if !entry.record.idioms.is_empty() {
             out.push_str("  idioms:\n");

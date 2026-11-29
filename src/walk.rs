@@ -16,7 +16,9 @@ use serde_json::{json, Value};
 
 use crate::checker::judge_all_values;
 use crate::clearing::{evaluate_with, Rules};
-use crate::dict::{lookup_records, template_from_lookup, Record};
+use crate::derivations::DerivationFinder;
+use crate::dictionaries;
+use crate::dict::{lookup_records, template_from_lookup_with_sources, Record};
 use crate::error::AwcResult;
 use crate::ledger::{
     append_record, build_line, cleared_keys, ledger_path, read_ledger, state_path, write_state,
@@ -45,6 +47,57 @@ struct IdiomInfo {
     key: String,
     phrase: String,
     text: String,
+}
+
+/// How many words this clearing has sent the student into definitions for.
+pub struct ChainState {
+    inside_cleared: usize,
+    warned: bool,
+    /// The word the clearing started on, for the command the notice offers.
+    root: String,
+    threshold: usize,
+}
+
+impl ChainState {
+    pub fn new(root: &str, threshold: usize) -> ChainState {
+        ChainState {
+            inside_cleared: 0,
+            warned: false,
+            root: collapse(root),
+            threshold: threshold.max(1),
+        }
+    }
+
+    /// The notice, given once: the source says get a simpler dictionary.
+    fn notice(&mut self, opts: &Options) -> Option<String> {
+        if self.warned || self.inside_cleared < self.threshold {
+            return None;
+        }
+        self.warned = true;
+        let mut text = format!(
+            "Many words inside definitions — the source says get a simpler dictionary. You have cleared {} words inside definitions in this clearing.\n",
+            self.inside_cleared
+        );
+        let chosen = opts.senses_dict.as_deref();
+        let offer = chosen
+            .and_then(|c| dictionaries::next_simpler(c, &opts.dicts))
+            .map(|path| {
+                let alias = dictionaries::alias_of(&path);
+                format!(
+                    "A simpler dictionary is installed: {} ({}). To switch: awc clear {} --use {}. Your ledger keeps the words already cleared; this word's own steps start again in the simpler dictionary.\n",
+                    dictionaries::describe(&path),
+                    path.display(),
+                    self.root,
+                    alias
+                )
+            })
+            .unwrap_or_else(|| {
+                "No simpler dictionary is installed. scripts/fetch-simple-wiktionary.sh adds the simplest one (Simple English Wiktionary).\n"
+                    .to_string()
+            });
+        text.push_str(&offer);
+        Some(text)
+    }
 }
 
 fn save_state(path: &Path, form: &Value, done: &BTreeSet<String>) -> AwcResult<()> {
@@ -194,6 +247,8 @@ fn walk<R: BufRead, W: Write>(
     records: &[Record],
     dict_names: &[String],
     rules: &Rules,
+    finder: &mut DerivationFinder,
+    chain: &mut ChainState,
     word: &str,
     context_arg: Option<&str>,
     input: &mut R,
@@ -201,13 +256,20 @@ fn walk<R: BufRead, W: Write>(
     depth: usize,
     ancestors: &[String],
 ) -> AwcResult<WalkOutcome> {
-    let dict_name = dict_names.first().cloned().unwrap_or_default();
-    let found = lookup_records(word, records, &dict_name);
+    let dict_name = opts
+        .senses_dict
+        .as_ref()
+        .and_then(|p| p.file_name())
+        .and_then(|n| n.to_str())
+        .map(|s| s.to_string())
+        .unwrap_or_else(|| dict_names.first().cloned().unwrap_or_default());
+    let mut found = lookup_records(word, records, &dict_name);
+    finder.fill_lookup(&mut found)?;
     if found.entries.is_empty() {
         emit(
             out,
             &format!(
-                "no entry for \"{}\" in: {}. Nothing is cleared. Use a dictionary that has the word: --dict FILE\n",
+                "no entry for \"{}\" in: {}. Nothing is cleared. Name a dictionary that has the word: --use NAME (see awc dicts) or --dict FILE\n",
                 collapse(word),
                 dict_names.join(", ")
             ),
@@ -250,7 +312,7 @@ fn walk<R: BufRead, W: Write>(
                         collapse(word)
                     ),
                 )?;
-                let template = template_from_lookup(&found, &opts.user);
+                let template = template_from_lookup_with_sources(&found, &opts.user);
                 match serde_json::to_value(template) {
                     Ok(v) => v,
                     Err(_) => json!({}),
@@ -258,7 +320,7 @@ fn walk<R: BufRead, W: Write>(
             }
         }
     } else {
-        let template = template_from_lookup(&found, &opts.user);
+        let template = template_from_lookup_with_sources(&found, &opts.user);
         match serde_json::to_value(template) {
             Ok(v) => v,
             Err(_) => json!({}),
@@ -474,6 +536,8 @@ fn walk<R: BufRead, W: Write>(
                 records,
                 dict_names,
                 rules,
+                finder,
+                chain,
                 &inner_word,
                 Some(info.text.as_str()),
                 input,
@@ -483,6 +547,11 @@ fn walk<R: BufRead, W: Write>(
             )?;
             match inner {
                 WalkOutcome::Cleared => {
+                    chain.inside_cleared += 1;
+                    if let Some(notice) = chain.notice(opts) {
+                        emit(out, "\n")?;
+                        emit(out, &notice)?;
+                    }
                     emit(
                         out,
                         &format!("Back to {} {}.{}:\n{}\n", headword, info.entry, info.n, info.text),
@@ -588,24 +657,35 @@ fn walk<R: BufRead, W: Write>(
         }
     }
 
-    // Step 5: the derivation.
+    // Step 5: the derivation, from another dictionary when this one has none.
     if !done.contains("derivation") {
-        let derivations: Vec<String> = found
+        let derivations: Vec<(String, Option<String>)> = found
             .entries
             .iter()
-            .filter_map(|e| e.record.derivation.clone())
-            .filter(|d| !d.is_empty())
+            .filter_map(|e| {
+                e.record
+                    .derivation
+                    .clone()
+                    .filter(|d| !d.is_empty())
+                    .map(|d| (d, e.derivation_source.clone()))
+            })
             .collect();
         if derivations.is_empty() {
             emit(
                 out,
                 &format!(
-                    "This dictionary gives no derivation for {headword}. Look it up in a larger dictionary.\n"
+                    "No installed dictionary gives a derivation for {headword}. Look it up in a larger dictionary.\n"
                 ),
             )?;
         } else {
-            emit(out, "--- derivation ---\n")?;
-            for d in &derivations {
+            let source = derivations
+                .iter()
+                .find_map(|(_, source)| source.clone());
+            match source {
+                Some(source) => emit(out, &format!("--- derivation (from {source}) ---\n"))?,
+                None => emit(out, "--- derivation ---\n")?,
+            }
+            for (d, _) in &derivations {
                 emit(out, &format!("{d}\n"))?;
             }
             emit(
@@ -797,11 +877,15 @@ pub fn run_clear<R: BufRead, W: Write>(
     out: &mut W,
 ) -> AwcResult<WalkOutcome> {
     let rules = Rules::from(opts);
+    let mut finder = DerivationFinder::new(opts.fallback_dicts.clone());
+    let mut chain = ChainState::new(word, opts.chain_threshold);
     walk(
         opts,
         records,
         dict_names,
         &rules,
+        &mut finder,
+        &mut chain,
         word,
         context,
         input,

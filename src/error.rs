@@ -9,7 +9,7 @@
 /// Exit code for an error identifier.
 pub fn exit_for(code: &str) -> i32 {
     match code {
-        "E01" | "E02" | "E03" | "E04" | "E05" | "E06" | "E21" | "E22" => 2,
+        "E01" | "E02" | "E03" | "E04" | "E05" | "E06" | "E21" | "E22" | "E24" => 2,
         "E10" => 3,
         "E40" => 4,
         "E11" | "E20" | "E23" | "E30" | "E31" | "E32" | "E33" | "E34" | "E35" | "E36"

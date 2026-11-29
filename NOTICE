@@ -21,3 +21,15 @@ fetch script downloads it from Project Gutenberg (ebook 29765) to the
 user's own machine. Project Gutenberg is a registered trademark of the
 Project Gutenberg Literary Archive Foundation, which is not connected
 with this project.
+
+Wiktionary. The Simple English Wiktionary and the English Wiktionary are
+published by the Wikimedia Foundation and their contributors under the
+Creative Commons Attribution-ShareAlike licence (CC BY-SA 3.0 / 4.0).
+This program ships none of their data: the fetch scripts download it to
+your own data folder (the Simple English Wiktionary dump from
+dumps.wikimedia.org; the English Wiktionary extract from kaikki.org,
+made by Tatu Ylonen's wiktextract). A dictionary file you build from them
+is under CC BY-SA; keep this attribution with it. The two small test
+fixtures in tests/fixtures (mini-simplewiktionary.xml, mini-kaikki.jsonl)
+are short excerpts of those sources and are under CC BY-SA, with the
+same attribution.

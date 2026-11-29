@@ -103,6 +103,7 @@ pub const FOLD_MAP: &[(char, &str)] = &[
 ];
 
 pub const DEFAULT_NEEDED: usize = 3;
+pub const DEFAULT_CHAIN_THRESHOLD: usize = 3;
 pub const DEFAULT_IDIOM_NEEDED: usize = 3;
 pub const DEFAULT_OVERLAP: f64 = 0.60;
 pub const COVERAGE: f64 = 0.80;

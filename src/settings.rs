@@ -26,11 +26,15 @@ use std::path::{Path, PathBuf};
 
 use serde_json::Value;
 
+use crate::dictionaries;
 use crate::error::{AwcError, AwcResult};
-use crate::tables::{DEFAULT_IDIOM_NEEDED, DEFAULT_NEEDED, DEFAULT_OVERLAP};
+use crate::tables::{DEFAULT_CHAIN_THRESHOLD, DEFAULT_IDIOM_NEEDED, DEFAULT_NEEDED, DEFAULT_OVERLAP};
 
 pub const COMMANDS: &[&str] = &[
     "import-webster",
+    "import-simple-wiktionary",
+    "import-wiktionary",
+    "dicts",
     "lookup",
     "clear",
     "template",
@@ -56,6 +60,7 @@ pub struct Cli {
     pub context: Option<String>,
     pub out: Option<String>,
     pub word: Option<String>,
+    pub use_name: Option<String>,
 }
 
 pub enum ParseOutcome {
@@ -105,6 +110,7 @@ pub fn parse_args(args: &[String]) -> ParseOutcome {
                     | "context"
                     | "out"
                     | "word"
+                    | "use"
             );
             if !takes_value {
                 return ParseOutcome::Failed {
@@ -130,6 +136,7 @@ pub fn parse_args(args: &[String]) -> ParseOutcome {
                 "context" => cli.context = Some(value.clone()),
                 "out" => cli.out = Some(value.clone()),
                 "word" => cli.word = Some(value.clone()),
+                "use" => cli.use_name = Some(value.clone()),
                 _ => {}
             }
             i += 2;
@@ -181,6 +188,8 @@ struct Config {
     min_sentences: Option<String>,
     min_idiom_sentences: Option<String>,
     overlap: Option<String>,
+    dictionary: Option<String>,
+    word_chain_threshold: Option<String>,
 }
 
 fn read_config(path: &Path) -> Config {
@@ -221,6 +230,12 @@ fn read_config(path: &Path) -> Config {
         cfg.min_sentences = take_num("min_sentences");
         cfg.min_idiom_sentences = take_num("min_idiom_sentences");
         cfg.overlap = take_num("overlap");
+        cfg.word_chain_threshold = take_num("word_chain_threshold");
+    }
+    match obj.get("dictionary") {
+        None => {}
+        Some(Value::String(s)) if !s.trim().is_empty() => cfg.dictionary = Some(s.clone()),
+        Some(_) => eprintln!("awc: warning: config field \"dictionary\" is not a name; ignored"),
     }
     cfg
 }
@@ -276,10 +291,22 @@ pub fn validate_user(name: &str) -> AwcResult<String> {
 pub struct Options {
     pub data_dir: PathBuf,
     pub user: String,
+    /// Every installed dictionary, ranked simplest first.
     pub dicts: Vec<PathBuf>,
+    /// The dictionary whose senses are cleared, chosen up front.
+    pub senses_dict: Option<PathBuf>,
+    /// The dictionaries the derivation step reads when the chosen one has
+    /// none: Wiktionary first, then Webster 1913.
+    pub fallback_dicts: Vec<PathBuf>,
+    /// Set when a dictionary was named that is not installed. Commands that
+    /// clear report it; an import does not stop for it.
+    pub choice_error: Option<String>,
     pub min_sentences: usize,
     pub min_idiom_sentences: usize,
     pub overlap: f64,
+    /// Words cleared inside definitions before the simpler-dictionary
+    /// notice is given once.
+    pub chain_threshold: usize,
 }
 
 fn number_setting(
@@ -345,7 +372,14 @@ impl Options {
                 }
             },
         };
-        let dicts = if !cli.dicts.is_empty() {
+        let chain_threshold = number_setting(
+            "word chain threshold",
+            "a whole number, 1 or more",
+            env("AWC_WORD_CHAIN").or(config.word_chain_threshold),
+            DEFAULT_CHAIN_THRESHOLD,
+            1,
+        )?;
+        let given: Vec<PathBuf> = if !cli.dicts.is_empty() {
             cli.dicts.iter().map(PathBuf::from).collect()
         } else if let Some(list) = env("AWC_DICT") {
             let sep = if cfg!(windows) { ';' } else { ':' };
@@ -356,14 +390,59 @@ impl Options {
         } else {
             list_dictionary_folder(&data_dir)
         };
+        let dicts = dictionaries::ranked(&given);
+        let requested = cli
+            .use_name
+            .clone()
+            .or_else(|| env("AWC_USE"))
+            .or(config.dictionary)
+            .filter(|v| !v.trim().is_empty());
+        let mut choice_error: Option<String> = None;
+        let senses_dict = match requested {
+            Some(name) => {
+                let by_path = PathBuf::from(&name);
+                if by_path.is_file() {
+                    Some(by_path)
+                } else {
+                    match dictionaries::resolve(&name, &dicts) {
+                        Some(path) => Some(path),
+                        None => {
+                            let installed: Vec<String> =
+                                dicts.iter().map(|p| dictionaries::alias_of(p)).collect();
+                            choice_error = Some(format!(
+                                "no installed dictionary is called \"{name}\"; installed: {}. Run awc dicts",
+                                if installed.is_empty() {
+                                    "none".to_string()
+                                } else {
+                                    installed.join(", ")
+                                }
+                            ));
+                            None
+                        }
+                    }
+                }
+            }
+            None => {
+                if !cli.dicts.is_empty() {
+                    cli.dicts.first().map(PathBuf::from)
+                } else {
+                    dicts.first().cloned()
+                }
+            }
+        };
+        let fallback_dicts = dictionaries::derivation_order(&dicts, senses_dict.as_deref());
 
         Ok(Options {
             data_dir,
             user,
             dicts,
+            senses_dict,
+            fallback_dicts,
+            choice_error,
             min_sentences,
             min_idiom_sentences,
             overlap,
+            chain_threshold,
         })
     }
 }
@@ -375,7 +454,10 @@ pub fn list_dictionary_folder(data_dir: &Path) -> Vec<PathBuf> {
     if let Ok(entries) = std::fs::read_dir(&dir) {
         for entry in entries.flatten() {
             let path = entry.path();
-            if path.extension().and_then(|e| e.to_str()) == Some("jsonl") {
+            let name = path.file_name().and_then(|n| n.to_str()).unwrap_or("");
+            if path.extension().and_then(|e| e.to_str()) == Some("jsonl")
+                && !name.to_lowercase().ends_with(".derivations.jsonl")
+            {
                 paths.push(path);
             }
         }
@@ -397,6 +479,9 @@ pub fn usage_text() -> String {
     let mut out = String::new();
     out.push_str("awc: clear a word by the steps (dictionary, sentences, derivation, idioms, notes)\n\n");
     out.push_str("  awc import-webster FILE          turn the Project Gutenberg Webster 1913 text into a dictionary\n");
+    out.push_str("  awc import-simple-wiktionary FILE  turn the Simple English Wiktionary dump into a dictionary\n");
+    out.push_str("  awc import-wiktionary FILE       turn the kaikki.org English Wiktionary JSONL into a dictionary\n");
+    out.push_str("  awc dicts                        list the installed dictionaries, simplest first\n");
     out.push_str("  awc lookup WORD                  show every definition, the derivation, idioms and notes\n");
     out.push_str("  awc clear WORD                   walk through the steps at the keyboard\n");
     out.push_str("  awc template WORD                print a clearing form for WORD to fill in (for agents)\n");
@@ -405,7 +490,7 @@ pub fn usage_text() -> String {
     out.push_str("  awc ledger                       list the words you have cleared\n");
     out.push_str("  awc find FILE                    list the words in a text you have not cleared\n");
     out.push_str("  awc version\n\n");
-    out.push_str("  options: --json  --user NAME  --data-dir DIR  --dict FILE  --min-sentences N\n");
-    out.push_str("           --min-idiom-sentences N  --overlap X\n");
+    out.push_str("  options: --json  --user NAME  --data-dir DIR  --dict FILE  --use NAME\n");
+    out.push_str("           --min-sentences N  --min-idiom-sentences N  --overlap X\n");
     out
 }

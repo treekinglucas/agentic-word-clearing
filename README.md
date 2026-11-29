@@ -53,6 +53,13 @@ It works out of the box with Webster's 1913 (public domain), fetched by the inst
 - **A supervisor or word clearer.** Checks a student's ledger: real sentences, every sense done, the derivation found.
 - **A program builder.** Another agent harness calls `awc` before it runs any command, so the commands' words are cleared first.
 
+## Safety protocols
+
+- **Safety protocol KSW.1** (Having the correct technology): the steps are those of the source, named with the book and page; the program adds no step of its own.
+- **Safety protocol KSW.2** (Knowing the technology): a word counts as cleared only when every sense, the derivation and the idioms are done.
+- **Safety protocol KSW.8** (Knocking out incorrect applications): thin sentences, restated definitions and skipped senses are refused, with the reason.
+- **Safety protocol KSW.9** (Closing the door on any possibility of incorrect technology): no AI model and no network inside the program; the same input always gives the same result.
+
 ## What it cannot do
 
 It cannot tell whether your sentence uses the word with the right meaning. Only you can. It refuses what is plainly not a use of the word: a sentence without the word itself (a plural, a verb ending or a derived word such as "likely" for "like" does not count), a definition said back, a copied line, the same sentence with one word changed, or a sentence about the word ("the word lantern means..."). A sentence that passes these checks is not proof of understanding.
@@ -67,6 +74,15 @@ scripts/fetch-webster-1913.sh target/release/awc
 ```
 
 The second line downloads Webster's 1913 Unabridged Dictionary (public domain; about 28 MB) from Project Gutenberg, once, and turns it into a dictionary file in your data folder. The dictionary is not part of this repository.
+
+For a simpler dictionary, run one or both of these once (they need `curl` or `wget`, and `bunzip2` for the first):
+
+```sh
+scripts/fetch-simple-wiktionary.sh target/release/awc
+scripts/fetch-wiktionary.sh target/release/awc
+```
+
+They are described under "Dictionaries" below.
 
 ## Use
 
@@ -89,11 +105,35 @@ Exit codes: 0 done; 2 a mistake in the command; 3 no dictionary installed; 4 not
 
 ## Your own dictionaries
 
-Webster's 1913 is large and old. The source advises a simple, good dictionary whose definitions do not send you off into many other words. You can add any dictionary you have the right to use: write it as one JSON object per line in the format in `docs/DICTIONARY-FORMAT.md`, put the file in the `dict` folder of your data folder, or name it with `--dict FILE`. Files are searched in name order; `--dict` files in the order given.
+Webster's 1913 is large and old. The source advises a simple, good dictionary whose definitions do not send you off into many other words. You can add any dictionary you have the right to use: write it as one JSON object per line in the format in `docs/DICTIONARY-FORMAT.md`, put the file in the `dict` folder of your data folder, or name it with `--dict FILE`. The installed dictionaries are ranked simplest first (see "Dictionaries" below); the one you choose supplies the senses and the others supply a derivation when it has none. With `--dict FILE`, the first file named supplies the senses.
 
 **Recommended dictionary:** the Oxford Student's Dictionary or the Oxford Children's Dictionary (Oxford University Press). Both are simple and good, the kind the source advises. They are copyrighted and are not included: use a copy you own. We sell nothing and earn no commission from Oxford or anyone else.
 
 Known limits of the Webster file: Greek letters in derivations were dropped by its transcribers, so some derivations stop at "Gr."; the book's phrases are found by their printed form, so a few may be missed or split; and in a few entries a note in brackets runs over a blank line and leaves a short closing fragment at the head of the first definition (for example, GROVE). Look at a printed dictionary when in doubt.
+
+## Dictionaries (simple to full)
+
+The source says to use a simple, good dictionary, and, when a clearing keeps sending you into other words, to get a simpler one: "if you find yourself spending a lot of time clearing words within definitions of words, you should get a simpler dictionary." (L. Ron Hubbard, *The Scientology Handbook*, "Clearing Words", step 7.) So the program ranks the dictionaries it has and lets the student choose one up front.
+
+| Rank | Dictionary | Licence |
+|---|---|---|
+| 1, simplest | Simple English Wiktionary | CC BY-SA 4.0 |
+| 2 | your own dictionary file, e.g. an Oxford Student's Dictionary | your copy, its licence |
+| 3 | English Wiktionary (via kaikki.org) | CC BY-SA 4.0 |
+| 4, fullest | Webster's 1913 | public domain |
+
+`awc dicts` lists what is installed, simplest first, and shows the one in use. Pick one with `awc clear run --use simple`, or `--use wiktionary`, `--use webster`, or the file name of any dictionary in your data folder. The choice can be kept in `awc-config.json` as `"dictionary": "simple"`. Without a choice, the simplest installed dictionary is used.
+
+Two dictionaries are fetched and imported once by the install scripts:
+
+- `scripts/fetch-simple-wiktionary.sh` downloads the Simple English Wiktionary dump and runs `awc import-simple-wiktionary`. The definitions are the work of the Simple English Wiktionary contributors and are used under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the attribution is printed by the import and written beside the file as `<name>.LICENSE.txt`.
+- `scripts/fetch-wiktionary.sh` downloads the English Wiktionary data (kaikki.org JSONL, more than 2 GB) and runs `awc import-wiktionary`. The definitions and etymologies are the work of the English Wiktionary contributors and kaikki.org, used under CC BY-SA 4.0; the attribution is printed and written beside the file. The importer also writes a small `wiktionary.derivations.jsonl` beside it, so the derivation step does not scan the whole dictionary for one word.
+
+Neither file is part of this repository.
+
+The Simple English Wiktionary gives no etymology for most words. The derivation step (step 4) then reads it from the next dictionary that has one: English Wiktionary first, then Webster's 1913, then any of your own files, and it prints which dictionary it came from, for example `--- derivation (from wiktionary.jsonl) ---`. The senses are always cleared from the dictionary you chose; only the derivation is taken from the fuller one.
+
+When one clearing takes you into definitions for more words than the threshold (three by default, `word_chain_threshold` in the config), the program says so once, quotes the source's rule above, and offers the next simpler installed dictionary with the exact command, for example `awc clear run --use simple`. The ledger keeps every word already cleared; this word's own steps start again in the simpler dictionary.
 
 ## Settings
 
@@ -103,6 +143,8 @@ Known limits of the Webster file: Greek letters in derivations were dropped by i
 | whose ledger | `--user` | `AWC_USER` | `default` |
 | sentences needed per definition | `--min-sentences` | `AWC_MIN_SENTENCES` | 3 |
 | sentences needed per idiom | `--min-idiom-sentences` | `AWC_MIN_IDIOM_SENTENCES` | 3 |
+| the dictionary for the senses | `--use` | `AWC_USE` | the simplest installed |
+| words inside definitions before the switch notice | (config file) | `AWC_WORD_CHAIN` | 3 |
 
 The minimum is this program's floor, not the source's and not a target. The source gives no number: keep making sentences until the meaning is clear.
 

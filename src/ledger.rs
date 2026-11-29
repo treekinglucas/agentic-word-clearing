@@ -27,10 +27,20 @@ pub fn ledger_path(opts: &Options) -> PathBuf {
 
 pub fn state_path(opts: &Options, word: &str) -> PathBuf {
     let name = key_of(word).replace(' ', "_");
+    // The dictionary is part of the name: if the student switches to a
+    // simpler dictionary mid-clearing, the saved answers belong to the old
+    // dictionary and are not read against the new one's senses.
+    let dictionary = opts
+        .senses_dict
+        .as_ref()
+        .and_then(|p| p.file_stem())
+        .and_then(|s| s.to_str())
+        .map(|s| s.to_lowercase())
+        .unwrap_or_else(|| "dictionary".to_string());
     opts.data_dir
         .join("state")
         .join(&opts.user)
-        .join(format!("{name}.json"))
+        .join(format!("{dictionary}-{name}.json"))
 }
 
 /// Create a folder and its parents. A new folder is mode 0700 on Unix.
@@ -216,7 +226,11 @@ pub fn build_line(
     let has_derivation = found
         .entries
         .iter()
-        .any(|e| e.record.derivation.as_ref().is_some_and(|d| !d.is_empty()));
+        .any(|e| e.record.derivation.as_ref().is_some_and(|d| !d.is_empty()))
+        || form
+            .get("derivation")
+            .and_then(|d| d.as_array())
+            .is_some_and(|list| !list.is_empty());
     let derivation_cleared = form.get("derivation_cleared") == Some(&Value::Bool(true));
     let derivation = if has_derivation && derivation_cleared {
         "cleared"

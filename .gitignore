@@ -1,5 +1,6 @@
 /target
 *.jsonl
 !tests/golden/*.jsonl
+!tests/fixtures/*.jsonl
 pg29765.txt
 .DS_Store
