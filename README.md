@@ -83,6 +83,8 @@ Exit codes: 0 done; 2 a mistake in the command; 3 no dictionary installed; 4 not
 
 Webster's 1913 is large and old. The source advises a simple, good dictionary whose definitions do not send you off into many other words. You can add any dictionary you have the right to use: write it as one JSON object per line in the format in `docs/DICTIONARY-FORMAT.md`, put the file in the `dict` folder of your data folder, or name it with `--dict FILE`. Files are searched in name order; `--dict` files in the order given.
 
+**Recommended dictionary:** the Oxford Student's Dictionary or the Oxford Children's Dictionary (Oxford University Press). Both are simple and good, the kind the source advises. They are copyrighted and are not included: use a copy you own. We sell nothing and earn no commission from Oxford or anyone else.
+
 Known limits of the Webster file: Greek letters in derivations were dropped by its transcribers, so some derivations stop at "Gr."; the book's phrases are found by their printed form, so a few may be missed or split; and in a few entries a note in brackets runs over a blank line and leaves a short closing fragment at the head of the first definition (for example, GROVE). Look at a printed dictionary when in doubt.
 
 ## Settings
