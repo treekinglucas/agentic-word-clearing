@@ -17,7 +17,7 @@ Ten: Closing the door on incorrect application.
 
 (L. Ron Hubbard, HCO Policy Letter of 7 February 1965, Keeping Scientology Working Series 1)
 
-This program serves point 2, Knowing the technology.
+This program serves KSW (Keeping Scientology Working) .2 (Knowing the technology).
 
 A small program that walks a person, or a software agent, through clearing a word: finding it in a dictionary and working with each definition until the word is fully understood. It runs on your own machine. It makes no network calls when it runs and uses no AI model.
 
