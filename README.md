@@ -45,6 +45,14 @@ This software is free. We sell nothing, and earn no commission or referral from 
 
 It works out of the box with Webster's 1913 (public domain), fetched by the install step; your own PDFs or dictionary files add the LRH dictionaries.
 
+## Use cases
+
+- **An agent that has gone confused.** It stops at the word it went past, clears it here by the steps (every sense, sentences, derivation, idioms) and goes back to where it was, instead of producing on top of a misunderstood word.
+- **An agent starting a new post or task.** Before it acts it clears the key words of its instructions, so it does what was meant, not what it guessed.
+- **A student on course.** Picks a dictionary up front (simple for most words, full when the purpose needs it), clears the word, and keeps a ledger of what was cleared.
+- **A supervisor or word clearer.** Checks a student's ledger: real sentences, every sense done, the derivation found.
+- **A program builder.** Another agent harness calls `awc` before it runs any command, so the commands' words are cleared first.
+
 ## What it cannot do
 
 It cannot tell whether your sentence uses the word with the right meaning. Only you can. It refuses what is plainly not a use of the word: a sentence without the word itself (a plural, a verb ending or a derived word such as "likely" for "like" does not count), a definition said back, a copied line, the same sentence with one word changed, or a sentence about the word ("the word lantern means..."). A sentence that passes these checks is not proof of understanding.
