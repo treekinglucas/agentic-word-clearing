@@ -39,11 +39,15 @@ Each word you clear is added to a ledger file on your machine.
 
 ## About the books
 
-The books are not included, to respect their copyright. Use the PDF copy you already have. If you don't have one, the official books are published by Bridge Publications: https://www.bridgepub.com · 1-888-885-5005 · info@bridgepub.com
+The books are not included, to respect their copyright. If you already have your own copy, use it.
 
-This software is free. We sell nothing, and earn no commission or referral from Bridge or anyone else.
+Where to get them, in this order:
 
-It works out of the box with Webster's 1913 (public domain), fetched by the install step; your own PDFs or dictionary files add the LRH dictionaries.
+1. **Bridge Publications**, the official publisher. This is the best place to get new books, and buying there supports the Church. https://www.bridgepub.com · 1-888-885-5005 · info@bridgepub.com
+2. **Your local Church of Scientology bookstore.** Most churches sell the books.
+3. **If money is truly tight**, used printed copies are sold on secondary markets such as eBay and Amazon, often for about the price of a coffee. Buying a used printed copy is legal. If you can afford it, please buy new from Bridge or your local church.
+
+This software is free. We sell nothing, and earn no commission or referral from Bridge, eBay, Amazon or anyone else. We built it to lower the barriers to the technology: for people far from a church, people without a supervisor nearby, and people short on money.
 
 ## Use cases
 
