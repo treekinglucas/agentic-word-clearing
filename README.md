@@ -25,6 +25,21 @@ The procedure is L. Ron Hubbard's. It is described in *The Scientology Handbook*
 
 > "A misunderstood word will remain misunderstood until one clears the meaning of the word." (L. Ron Hubbard, *The Scientology Handbook*, "Clearing Words")
 
+## Start here
+
+**Recommended: let your AI set it up.** Paste this into an AI coding assistant (Claude Code, or
+any AI that can run commands on your computer):
+
+```
+Please set up agentic-word-clearing on my computer by following the file SETUP-WITH-AI.md at https://github.com/treekinglucas/agentic-word-clearing. Explain each step to me in plain words, and stop and ask me before installing anything or changing my system settings.
+```
+
+**Prefer to do it yourself?** Follow [SETUP-BY-HAND.md](SETUP-BY-HAND.md) — about 20 minutes,
+most of it the one-time dictionary download and install.
+
+You need a Mac, Linux or Windows computer and internet for the one-time download (Rust, three
+small libraries, and the public-domain dictionary); after that the program runs offline.
+
 ## What it does, in the order of the source
 
 1. Looks the word up and shows every definition, whole.
@@ -51,12 +66,25 @@ This software is free. We sell nothing, and earn no commission or referral from 
 
 ## Use cases
 
-- **An agent that has gone confused.** It stops at the word it went past, clears it here by the steps (every sense, sentences, derivation, idioms) and goes back to where it was, instead of producing on top of a misunderstood word.
-- **An agent starting a new post or task.** Before it acts it clears the key words of its instructions, so it does what was meant, not what it guessed.
-- **A student on course.** Picks a dictionary up front (simple for most words, full when the purpose needs it), clears the word, and keeps a ledger of what was cleared.
-- **A supervisor or word clearer.** Checks a student's ledger: real sentences, every sense done, the derivation found.
-- **A program builder.** Another agent harness calls `awc` before it runs any command, so the commands' words are cleared first.
+*The examples use the program's short name, `awc`. If your shell does not find it, use the full path from SETUP-BY-HAND.md, such as `./target/release/awc`.*
 
+- **An agent that has gone confused.** It stops at the word it went past, clears it here by the steps (every sense, sentences, derivation, idioms) and goes back to where it was, instead of producing on top of a misunderstood word. It helps because the agent fixes the cause instead of guessing again. Example: `awc template confuse --json`
+- **An agent starting a new post or task.** Before it acts it clears the key words of its instructions, so it does what was meant, not what it guessed. It helps because the instructions are read the way they were written. Example: `awc find instructions.txt`
+- **A student on course.** Picks a dictionary up front (simple for most words, full when the purpose needs it), clears the word, and keeps a ledger of what was cleared. It helps because the student can see what has been cleared and return to it. Example: `awc clear run --context "Run the machine for ten minutes."`
+- **A supervisor or word clearer.** Checks a student's ledger: real sentences, every sense done, the derivation found. It helps because the check is a file, not a memory. Example: `awc ledger --user student`
+- **A program builder.** Another agent harness calls `awc` before it runs any command, so the commands' words are cleared first. It helps because every automated action starts from cleared words. Example: `awc find commands.txt`
+
+**Everyday uses**
+
+- **You are reading a manual or a contract and hit a word you are not sure of.** Look it up and read every sense before you act. It helps because a misunderstood word in a manual can cost you a repair or a job. Example: `awc lookup torque`
+- **You are helping a student or a child with schoolwork.** Use a simple dictionary first, then the full one when the purpose needs it. It helps because the student clears the word instead of skipping it. Example: `awc lookup fraction`
+- **You are learning English.** Read the senses and the idioms for a common word, and make up your own sentences for each one. It helps because the phrases are part of the language, not extras. Example: `awc lookup through`
+- **You are writing or editing.** Check every sense of a familiar word before you use it in a title or a contract. It helps because the familiar word is often the one that hides a second meaning. Example: `awc lookup set`
+
+**Agent and automation uses**
+
+- **An agent filling in a clearing form.** It prints the form, fills in the context, the senses, sentences and derivation, and submits it. It helps because the same steps are checked mechanically. Example: `awc template chimney --json > form.json`
+- **An agent checking its own work before it reports done.** It scans the text it is about to send for words it has not cleared. It helps because unclear words are caught before the message leaves. Example: `awc find draft.txt`
 ## Safety protocols
 
 - **Safety protocol KSW.1** (Having the correct technology): the steps are those of the source, named with the book and page; the program adds no step of its own.
